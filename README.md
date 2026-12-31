@@ -1,0 +1,2 @@
+# PulseAI-AI-Powered-Wearable-Data-Engineering-Pipeline
+An end-to-end data engineering project that automates fitness data ingestion, transformation and storage using Python, SQL and ETL pipelines. It integrates Generative AI, Large Language Models (LLMs), Natural Language Processing (NLP), and Prompt Engineering , to deliver personalized health insights through a context-aware chatbot and dashboard.
